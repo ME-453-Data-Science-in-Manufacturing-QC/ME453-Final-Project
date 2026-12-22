@@ -1,0 +1,7 @@
+# Libraries imported by the notebook (versions not pinned; the notebook was run with TensorFlow 2.x)
+tensorflow
+numpy
+pandas
+matplotlib
+pillow
+opencv-python
